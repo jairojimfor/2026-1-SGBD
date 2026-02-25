@@ -1,0 +1,29 @@
+============================================================
+RESUMEN DE DATOS GENERADOS
+============================================================
+
+Semilla utilizada (SEED): 42
+
+Estudiantes: 200
+  - Activos:   169
+  - Inactivos: 31
+Materias:   50
+Salones:    30
+Inscripciones: 547
+
+============================================================
+ESTADÍSTICAS DE CONSISTENCIA
+============================================================
+
+Carreras con estudiantes y materias: 10
+Promedio general de notas: 2.47
+
+============================================================
+ARCHIVOS GENERADOS
+============================================================
+
+1. salones.sql          - Inserts para tabla salones
+2. estudiantes.sql      - Inserts para tabla estudiantes
+3. materias.sql         - Inserts para tabla materias
+4. materia_estudiante.sql - Inserts para tabla materia_estudiante
+5. todos_los_inserts.sql - Todos los inserts en un solo archivo

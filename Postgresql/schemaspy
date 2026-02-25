@@ -1,0 +1,16 @@
+curl -L https://github.com/schemaspy/schemaspy/releases/download/v6.2.4/schemaspy-6.2.4.jar \
+    --output ~/Downloads/schemaspy.jar
+
+curl -L https://jdbc.postgresql.org/download/postgresql-42.5.4.jar \
+    --output ~/Downloads/jdbc-driver.jar
+
+java -jar ~/Downloads/schemaspy.jar \
+    -t pgsql11 \
+    -dp ~/Downloads/jdbc-driver.jar \
+    -db postgres \
+    -host 127.0.0.1 \
+    -port 5433 \
+    -u postgres \
+    -p sgbt_test \
+    -s sgbd_sem2 \
+    -o "/mnt/c/Users/bearcat/Desktop/PersonalData/Obsidian/bearcat_brain/EstudiosUniversitarios/EscuelaColombianaIng/2026-1 SGBD/Postgresql/schemaSpy_output"
