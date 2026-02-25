@@ -1,7 +1,7 @@
 # SQL dumps generados
 Postgresql/schemaSpy_output/
 Postgresql/estudiantes.sql
-Postgresql/materia_estudiantes.sql
+Postgresql/materia_estudiante.sql
 Postgresql/materias.sql
 Postgresql/salones.sql
 Postgresql/todos_los_inserts.sql
