@@ -1,0 +1,18 @@
+# SQL dumps generados
+Postgresql/schemaSpy_output/
+Postgresql/estudiantes.sql
+Postgresql/materia_estudiantes.sql
+Postgresql/materias.sql
+Postgresql/salones.sql
+Postgresql/todos_los_inserts.sql
+
+# Variables de entorno
+Postgresql/backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
